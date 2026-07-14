@@ -1,0 +1,6 @@
+{
+  "name": "PDF 생성 및 관리 도구",
+  "description": "이미지를 PDF로 변환, 여러 PDF 파일 병합, 페이지 범위 및 북마크 기준 PDF 분할 기능을 제공하는 강력한 PDF 도구입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
